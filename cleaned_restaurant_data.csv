@@ -1,0 +1,498 @@
+Order_ID,Order_Date,Restaurant_Name,City,Cuisine_Type,Order_Type,Quantity,Item_Price,Discount_Rate,Total_Amount,Customer_Rating,Preparation_Time_Min,Delivery_Time_Min,Payment_Method,Order_Status,Discount_Amount,Order_Month
+ORD-0001,2025-11-24,Urben Tandoor,Bengaluru,North Indian,Dine-In,4.0,236.28,0.0,945.12,5.0,10.0,48.0,Cash,Completed,0.0,November
+ORD-0002,2025-02-17,Gren Bowl,Hyderabad,Indian,Delivery,4.0,881.94,0.2,2822.21,5.0,31.0,38.0,Debit Card,Refunded,705.5520000000001,February
+ORD-0003,2025-05-23,Taste of Inda,Bengaluru,Italian,Delivery,7.0,461.08,0.0,3227.56,2.0,53.0,53.0,Cash,Completed,0.0,May
+ORD-0004,2025-07-14,Urban Tandor,Pune,Continental,Delivery,5.0,983.98,0.2,3935.92,4.0,39.0,25.0,Debit Card,Completed,983.98,July
+ORD-0005,2025-10-10,The Curry Hous,Pune,unknown,Delivery,2.0,131.32,0.0,262.64,3.0,10.0,39.0,Cash,Cancelled,0.0,October
+ORD-0006,2025-05-23,Cafe Aroma,Pune,unknown,Takeaway,6.0,314.65,0.05,1793.5,1.0,43.0,48.0,Wallet,Completed,94.395,May
+ORD-0007,2025-03-25,Cafe Arma,Kolkata,unknown,Delivery,4.0,846.77,0.0,3387.08,2.0,57.0,14.0,Credit Card,Cancelled,0.0,March
+ORD-0008,2025-05-18,Urban Tandoor,Hyderabad,unknown,Dine-In,8.0,523.11,0.2,3347.9,4.0,14.0,48.0,Upi,Completed,836.9760000000001,May
+ORD-0009,2025-10-15,Dragon Wok,Chennai,Fast Food,Delivery,7.0,485.44,0.0,3398.08,3.0,36.0,21.0,Cash,Completed,0.0,October
+ORD-0010,2025-03-20,unknown,Delhi,Fast Food,Delivery,2.0,510.94,0.15,868.6,4.0,38.0,42.0,Wallet,Completed,153.28199999999998,March
+ORD-0011,2025-12-15,Momo Street,Mumbai,North Indian,Delivery,6.0,204.94,0.1,1106.68,2.0,34.0,10.0,Credit Card,Refunded,122.964,December
+ORD-0012,2025-04-02,Dragon Wok,Mumbai,North Indian,Delivery,4.0,251.18,0.0,1004.72,5.0,54.0,77.0,Cash,Refunded,0.0,April
+ORD-0013,2025-06-15,Cafe Aroma,Bengaluru,Chinese,Takeaway,5.0,348.19,0.0,1740.95,5.0,36.0,48.0,Cash,Cancelled,0.0,June
+ORD-0014,2025-02-05,Taste of India,Delhi,Italian,Delivery,8.0,1140.47,0.0,9123.76,3.0,38.0,87.0,Debit Card,Completed,0.0,February
+ORD-0015,2025-10-04,Taste of India,Hyderabad,North Indian,Takeaway,6.0,570.67,0.15,2910.42,4.0,12.0,48.0,Upi,Completed,513.603,October
+ORD-0016,2025-06-23,Spice Garden,Hyderabad,South Indian,Dine-In,2.0,872.78,0.0,1745.56,2.0,9.0,48.0,Credit Card,Completed,0.0,June
+ORD-0017,2025-09-21,Green Bowl,Chennai,Mexican,Dine-In,3.0,890.15,0.15,2269.88,5.0,35.0,48.0,Debit Card,Cancelled,400.56749999999994,September
+ORD-0018,2025-04-08,Urban Tandoor,Mumbai,Fast Food,Takeaway,7.0,540.43,0.2,3026.41,1.0,48.0,48.0,Cash,Cancelled,756.602,April
+ORD-0019,2025-06-23,Taste of India,Mumbai,South Indian,Dine-In,4.0,680.64,0.0,2722.56,4.0,16.0,48.0,Debit Card,Completed,0.0,June
+ORD-0020,2025-02-08,Cafe Aroma,Mumbai,Indian,Delivery,1.0,1165.28,0.0,1165.28,2.0,31.0,72.0,Debit Card,Completed,0.0,February
+ORD-0021,2025-07-25,Food Junction,Bengaluru,Italian,Takeaway,1.0,1183.55,0.05,1124.37,4.0,23.0,48.0,Wallet,Cancelled,59.1775,July
+ORD-0022,2025-03-21,Green Bowl,Chennai,South Indian,Dine-In,1.0,917.73,0.0,917.73,1.0,36.0,48.0,Wallet,Refunded,0.0,March
+ORD-0023,2025-03-22,Spice Garden,Mumbai,Italian,Dine-In,2.0,836.24,0.0,1672.48,4.0,12.0,48.0,Wallet,unknown,0.0,March
+ORD-0024,2025-01-21,South Spice,Mumbai,Fast Food,Delivery,6.0,1126.87,0.0,6761.22,3.0,20.0,43.0,Debit Card,Completed,0.0,January
+ORD-0025,2025-12-10,Burger Hub,Chennai,Mexican,Takeaway,2.0,90.43,0.15,153.73,5.0,11.0,48.0,Wallet,Completed,27.129,December
+ORD-0026,2025-09-17,The Curry House,Delhi,Continental,Dine-In,4.0,493.87,0.0,1975.48,4.0,58.0,48.0,Wallet,Refunded,0.0,September
+ORD-0027,2025-01-05,Burger Hub,Chennai,Chinese,Dine-In,5.0,209.28,0.0,1046.4,3.0,14.0,48.0,Credit Card,Refunded,0.0,January
+ORD-0028,2025-04-18,Momo Street,Pune,unknown,Delivery,5.0,646.06,0.05,3068.78,1.0,10.0,64.0,Credit Card,Completed,161.515,April
+ORD-0029,2025-01-02,Pizza Point,Delhi,North Indian,Dine-In,8.0,660.48,0.1,5024.74,5.0,5.0,48.0,Cash,Completed,528.384,January
+ORD-0028,2025-10-07,Spice Garden,Pune,Italian,Takeaway,3.0,126.85,0.05,361.52,1.0,62.0,48.0,Upi,Completed,19.0275,October
+ORD-0031,2025-12-08,urban tandoor,Pune,Fast Food,Delivery,3.0,1116.86,0.0,3350.58,2.0,56.0,32.0,Debit Card,Completed,0.0,December
+ORD-0032,2025-04-02,Momo Street,Pune,Fast Food,Delivery,4.0,378.82,0.2,1212.22,1.0,29.0,14.0,Debit Card,Completed,303.056,April
+ORD-0033,2025-04-13,Olive Bistro,Bhubaneswar,Continental,Takeaway,4.0,329.67,0.2,1054.94,2.0,30.0,48.0,Credit Card,Completed,263.73600000000005,April
+ORD-0034,2025-05-23,PIZZA POINT,Kolkata,Continental,Dine-In,2.0,1062.28,0.05,2018.33,2.0,42.0,48.0,Cash,Completed,106.22800000000001,May
+ORD-0035,2025-11-02,Royal Biryani,Pune,Continental,Takeaway,2.0,511.42,0.15,869.41,2.0,21.0,48.0,Debit Card,Completed,153.426,November
+ORD-0036,2025-09-24,Food Junction,Hyderabad,Continental,Takeaway,2.0,1142.74,0.05,2171.21,5.0,25.0,48.0,Credit Card,Refunded,114.274,September
+ORD-0037,2025-06-08,Burger Hub,Kolkata,Continental,Takeaway,5.0,700.94,0.0,3504.7,4.0,47.0,48.0,Upi,Refunded,0.0,June
+ORD-0038,2025-10-19,The Curry House,Kolkata,Indian,Takeaway,5.0,315.4,0.15,1340.45,5.0,46.0,48.0,Debit Card,Cancelled,236.54999999999998,October
+ORD-0039,2025-08-15,Burger Hub,Hyderabad,Mexican,Delivery,3.0,817.91,0.05,2331.04,5.0,47.0,89.0,Credit Card,Completed,122.68650000000001,August
+ORD-0297,2025-05-01,Burger Hub,Chennai,South Indian,Dine-In,3.0,107.36,0.0,322.08,4.0,44.0,48.0,Debit Card,Cancelled,0.0,May
+ORD-0041,2025-11-19,South Spice,Hyderabad,Fast Food,Takeaway,7.0,353.26,0.2,1978.26,1.0,62.0,48.0,Debit Card,Completed,494.56399999999996,November
+ORD-0042,2025-04-01,Taste of India,Bhubaneswar,Indian,Delivery,4.0,1107.57,0.0,4430.28,4.0,13.0,69.0,Wallet,Refunded,0.0,April
+ORD-0043,2025-11-01,Pizza Point,Bhubaneswar,Fast Food,Delivery,5.0,1084.87,0.2,6943.17,4.0,33.0,43.0,Upi,Completed,1084.87,November
+ORD-0044,2025-09-24,Cafe Aroma,Hyderabad,North Indian,Takeaway,2.0,879.17,0.0,1758.34,3.0,26.0,48.0,Wallet,Completed,0.0,September
+ORD-0409,2025-03-12,Coastal Treat,Hyderabad,Fast Food,Delivery,3.0,871.19,0.0,2613.57,4.0,31.0,52.0,Wallet,unknown,0.0,March
+ORD-0046,2025-08-01,Spice Garden,Hyderabad,Fast Food,Takeaway,1.0,1039.54,0.15,883.61,4.0,35.0,48.0,Credit Card,Completed,155.93099999999998,August
+ORD-0047,2025-07-19,Olive Bistro,Kolkata,South Indian,Takeaway,4.0,385.69,0.1,1388.48,1.0,29.0,48.0,Debit Card,Completed,154.276,July
+ORD-0048,2025-08-28,Food Junction,Delhi,Indian,Takeaway,1.0,174.02,0.1,156.62,2.0,60.0,48.0,Upi,Completed,17.402,August
+ORD-0049,2025-05-14,Royal Biryani,Pune,South Indian,Takeaway,6.0,458.0,0.1,2473.2,3.0,53.0,48.0,Credit Card,Completed,274.8,May
+ORD-0050,2025-08-29,Spice Garden,Bengaluru,Continental,Dine-In,2.0,954.98,0.2,1527.97,1.0,53.0,48.0,Upi,Completed,381.992,August
+ORD-0051,2025-01-11,South Spice,Delhi,South Indian,Dine-In,8.0,829.79,0.15,5642.57,2.0,34.0,48.0,Credit Card,Completed,995.7479999999999,January
+ORD-0052,2025-11-07,South Spice,Mumbai,Italian,Takeaway,2.0,728.13,0.05,1383.45,5.0,48.0,48.0,Debit Card,Completed,72.813,November
+ORD-0053,2025-02-08,South Spice,Hyderabad,Chinese,Delivery,5.0,1032.33,0.15,4387.4,3.0,36.0,82.0,Cash,Completed,774.2475,February
+ORD-0054,2025-09-30,Royal Biryani,Pune,Chinese,Delivery,6.0,94.17,0.1,508.52,4.0,11.0,65.0,Credit Card,Cancelled,56.502,September
+ORD-0055,2025-12-29,Coastal Treat,Kolkata,Italian,Delivery,5.0,769.82,0.15,3271.74,4.0,34.0,65.0,Wallet,Completed,577.365,December
+ORD-0056,2025-06-15,Olive Bistro,Hyderabad,Chinese,Takeaway,8.0,353.13,0.1,2542.54,5.0,44.0,48.0,Credit Card,Completed,282.504,June
+ORD-0057,2025-09-11,Olive Bistro,Pune,Italian,Takeaway,4.0,477.4,0.05,1814.12,3.0,22.0,48.0,Wallet,Completed,95.48,September
+ORD-0058,2025-09-22,Green Bowl,Mumbai,South Indian,Delivery,7.0,627.21,0.0,4390.47,4.0,46.0,72.0,Debit Card,Completed,0.0,September
+ORD-0059,2025-02-17,The Curry House,Hyderabad,Fast Food,Delivery,4.0,422.95,0.15,1438.03,3.0,35.0,80.0,Wallet,Completed,253.76999999999998,February
+ORD-0060,2025-08-06,Momo Street,Pune,Continental,Delivery,8.0,383.43,0.05,2914.07,2.0,12.0,34.0,Credit Card,Completed,153.372,August
+ORD-0061,2025-10-02,Taste of India,Delhi,South Indian,Dine-In,8.0,389.68,0.15,2649.82,5.0,43.0,48.0,Cash,Completed,467.616,October
+ORD-0062,2025-06-01,Green Bowl,Pune,Italian,Takeaway,1.0,872.98,0.0,872.98,3.0,7.0,48.0,Wallet,Completed,0.0,June
+ORD-0063,2025-12-24,Coastal Treat,Bhubaneswar,Chinese,Dine-In,5.0,605.72,0.1,2725.74,3.0,16.0,48.0,Credit Card,Cancelled,302.86000000000007,December
+ORD-0064,2025-02-28,Olive Bistro,Mumbai,Fast Food,Takeaway,2.0,726.26,0.2,1162.02,1.0,14.0,48.0,Wallet,Completed,290.504,February
+ORD-0065,2025-02-13,Green Bowl,Mumbai,Fast Food,Delivery,4.0,948.78,0.1,3415.61,4.0,63.0,66.0,Credit Card,Refunded,379.512,February
+ORD-0066,2025-08-08,The Curry House,Bengaluru,Chinese,Dine-In,4.0,376.4,0.0,1505.6,2.0,20.0,48.0,Wallet,Completed,0.0,August
+ORD-0067,2025-03-22,Spice Garden,unknown,Mexican,Delivery,8.0,406.21,0.0,3249.68,3.0,50.0,48.0,Debit Card,Completed,0.0,March
+ORD-0068,2025-12-18,Green Bowl,unknown,South Indian,Takeaway,2.0,689.91,0.2,1103.86,2.0,63.0,48.0,Upi,Completed,275.964,December
+ORD-0069,2025-01-31,unknown,Chennai,North Indian,Takeaway,2.0,604.94,0.05,1149.39,4.0,65.0,48.0,Wallet,Refunded,60.49400000000001,January
+ORD-0070,2025-09-10,Cafe Aroma,Mumbai,Indian,Takeaway,6.0,756.16,0.0,4536.96,1.0,19.0,48.0,Credit Card,Refunded,0.0,September
+ORD-0071,2025-01-21,Taste of India,Delhi,Mexican,Delivery,8.0,660.48,0.0,8848.0,5.0,32.0,72.0,Cash,Cancelled,0.0,January
+ORD-0072,2025-06-28,Royal Biryani,Pune,Continental,Delivery,2.0,1040.66,0.05,1977.25,4.0,49.0,73.0,Credit Card,Cancelled,104.06600000000002,June
+ORD-0073,2025-10-09,Spice Garden,Bhubaneswar,Chinese,Takeaway,5.0,442.07,0.1,1989.32,5.0,57.0,48.0,Wallet,Cancelled,221.035,October
+ORD-0074,2025-07-31,unknown,Hyderabad,Continental,Delivery,8.0,780.46,0.0,6243.68,2.0,22.0,80.0,Upi,Completed,0.0,July
+ORD-0075,2025-08-13,Food Junction,Bhubaneswar,Chinese,Dine-In,4.0,874.96,0.05,3324.85,5.0,5.0,48.0,Cash,Completed,174.99200000000002,August
+ORD-0076,2025-02-28,Cafe Aroma,Mumbai,Italian,Takeaway,5.0,649.94,0.05,3087.22,4.0,58.0,48.0,Debit Card,Completed,162.485,February
+ORD-0077,2025-08-22,Dragon Wok,Delhi,Fast Food,Dine-In,3.0,1047.71,0.05,2985.97,4.0,26.0,48.0,Cash,Completed,157.15650000000002,August
+ORD-0078,2025-06-02,Olive Bistro,Bhubaneswar,Italian,Takeaway,8.0,466.54,0.15,3172.47,5.0,29.0,48.0,Credit Card,Completed,559.848,June
+ORD-0079,2025-12-24,Green Bowl,Kolkata,unknown,Takeaway,1.0,436.36,0.1,392.72,4.0,29.0,48.0,Debit Card,Completed,43.636,December
+ORD-0080,2025-03-06,Dragon Wok,Pune,Chinese,Takeaway,2.0,669.07,0.1,1204.33,1.0,51.0,48.0,Debit Card,Completed,133.81400000000002,March
+ORD-0081,2025-02-08,Cafe Aroma,Chennai,Continental,Delivery,7.0,807.82,0.05,5372.0,5.0,29.0,50.0,Debit Card,Refunded,282.737,February
+ORD-0082,2025-01-19,South Spice,Mumbai,South Indian,Delivery,5.0,1197.12,0.2,4788.48,1.0,32.0,22.0,Cash,Cancelled,1197.12,January
+ORD-0083,2025-03-27,Momo Street,Chennai,Indian,Dine-In,5.0,971.68,0.05,5538.58,3.0,28.0,48.0,Upi,Completed,242.92,March
+ORD-0084,2025-09-29,Royal Biryani,Delhi,Italian,Dine-In,2.0,762.63,0.1,1372.73,5.0,48.0,48.0,Debit Card,Refunded,152.526,September
+ORD-0085,2025-03-15,Green Bowl,Bhubaneswar,North Indian,Takeaway,5.0,826.86,0.1,3720.87,3.0,48.0,48.0,Cash,Cancelled,413.43000000000006,March
+ORD-0086,2025-06-26,South Spice,Chennai,Fast Food,Delivery,5.0,591.66,0.05,2810.38,2.0,29.0,71.0,Cash,Completed,147.915,June
+ORD-0087,2025-07-15,South Spice,Pune,North Indian,Delivery,5.0,104.57,0.2,418.28,4.0,22.0,11.0,Wallet,Completed,104.57,July
+ORD-0088,2025-11-07,Momo Street,Bhubaneswar,North Indian,Dine-In,6.0,325.29,0.0,1951.74,5.0,21.0,48.0,Cash,Completed,0.0,November
+ORD-0089,2025-06-08,Taste of India,Bhubaneswar,Indian,Delivery,6.0,900.24,0.0,5401.44,3.0,25.0,63.0,Upi,Completed,0.0,June
+ORD-0090,2025-03-09,Taste of India,Pune,North Indian,Dine-In,5.0,1103.73,0.1,4966.78,3.0,52.0,48.0,Cash,Cancelled,551.865,March
+ORD-0091,2025-02-08,Coastal Treat,Hyderabad,Fast Food,Delivery,6.0,181.14,0.1,978.16,1.0,21.0,78.0,Cash,Cancelled,108.684,February
+ORD-0092,2025-07-08,Burger Hub,Chennai,Fast Food,Delivery,6.0,201.35,0.0,1208.1,4.0,6.0,89.0,Wallet,Completed,0.0,July
+ORD-0093,2025-11-09,Green Bowl,Mumbai,Mexican,Delivery,5.0,807.15,0.0,4035.75,2.0,7.0,14.0,Credit Card,Cancelled,0.0,November
+ORD-0094,2025-03-01,Urban Tandoor,Hyderabad,Italian,Takeaway,8.0,660.48,0.2,3171.39,5.0,31.0,48.0,Debit Card,Completed,1056.768,March
+ORD-0095,2025-09-08,South Spice,Kolkata,North Indian,Dine-In,6.0,323.34,0.1,1746.04,2.0,59.0,48.0,Cash,Completed,194.00400000000002,September
+ORD-0096,2025-10-06,Food Junction,Pune,Indian,Takeaway,5.0,292.59,0.0,1462.95,4.0,10.0,48.0,Wallet,Completed,0.0,October
+ORD-0097,2025-01-26,Taste of India,Pune,South Indian,Dine-In,4.0,156.84,0.15,533.26,2.0,42.0,48.0,Upi,Completed,94.104,January
+ORD-0098,2025-03-17,Taste of India,Bengaluru,North Indian,Dine-In,3.0,685.04,0.0,2055.12,1.0,47.0,48.0,Upi,Completed,0.0,March
+ORD-0099,2025-03-07,Taste of India,Hyderabad,Continental,Dine-In,3.0,377.21,0.0,1131.63,3.0,38.0,48.0,Cash,Cancelled,0.0,March
+ORD-0100,2025-08-18,Taste of India,Pune,Chinese,Takeaway,4.0,1138.87,0.0,4555.48,5.0,24.0,48.0,Cash,Completed,0.0,August
+ORD-0101,2025-09-03,Olive Bistro,Kolkata,Fast Food,Delivery,2.0,660.48,0.1,1132.38,1.0,62.0,20.0,Credit Card,Refunded,132.096,September
+ORD-0102,2025-03-17,Urban Tandoor,Delhi,North Indian,Delivery,6.0,506.61,0.15,2583.71,5.0,36.0,68.0,Wallet,Refunded,455.94899999999996,March
+ORD-0103,2025-08-09,Urban Tandoor,Mumbai,South Indian,Takeaway,8.0,1074.66,0.1,7737.55,3.0,57.0,48.0,Debit Card,Cancelled,859.7280000000001,August
+ORD-0104,2025-02-18,Pizza Point,Kolkata,Continental,Delivery,5.0,499.22,0.0,2496.1,4.0,9.0,21.0,Cash,Completed,0.0,February
+ORD-0105,2025-08-10,unknown,Pune,Italian,Delivery,1.0,736.84,0.15,626.31,5.0,26.0,25.0,Debit Card,Completed,110.526,August
+ORD-0106,2025-12-07,Taste of India,Kolkata,Indian,Takeaway,5.0,473.84,0.15,2013.82,5.0,18.0,48.0,Debit Card,Completed,355.37999999999994,December
+ORD-0107,2025-02-25,Pizza Point,Pune,Chinese,Takeaway,4.0,984.09,0.15,3345.91,5.0,44.0,48.0,Wallet,Completed,590.454,February
+ORD-0108,2025-01-15,Coastal Treat,Chennai,North Indian,Takeaway,6.0,86.84,0.0,521.04,5.0,47.0,48.0,Cash,Completed,0.0,January
+ORD-0109,2025-11-21,Spice Garden,Mumbai,South Indian,Takeaway,7.0,588.08,0.0,4116.56,3.0,24.0,48.0,Wallet,Refunded,0.0,November
+ORD-0110,2025-02-13,Food Junction,Bengaluru,Italian,Dine-In,1.0,834.84,0.05,793.1,4.0,47.0,48.0,Debit Card,Refunded,41.742000000000004,February
+ORD-0111,2025-08-15,Royal Biryani,Chennai,South Indian,Delivery,2.0,466.59,0.0,933.18,3.0,48.0,85.0,Debit Card,Refunded,0.0,August
+ORD-0112,2025-12-08,The Curry House,Bengaluru,South Indian,Takeaway,1.0,88.61,0.05,84.18,2.0,54.0,48.0,Credit Card,Completed,4.4305,December
+ORD-0113,2025-06-17,URBAN TANDOOR,Bengaluru,Mexican,Delivery,7.0,276.78,0.1,1743.71,5.0,50.0,39.0,Wallet,Refunded,193.74599999999998,June
+ORD-0114,2025-12-09,Taste of India,Pune,Chinese,Takeaway,1.0,568.57,0.1,511.71,1.0,60.0,48.0,Wallet,Cancelled,56.857000000000006,December
+ORD-0115,2025-10-21,Royal Biryani,Kolkata,North Indian,Dine-In,7.0,103.36,0.05,687.34,2.0,56.0,48.0,Credit Card,Completed,36.176,October
+ORD-0116,2025-08-12,Olive Bistro,Mumbai,unknown,Takeaway,7.0,666.84,0.1,4201.09,3.0,52.0,48.0,Upi,Completed,466.788,August
+ORD-0117,2025-03-28,Urban Tandoor,Mumbai,South Indian,Takeaway,6.0,894.66,0.2,4294.37,2.0,20.0,48.0,Upi,Completed,1073.592,March
+ORD-0118,2025-04-12,Coastal Treat,Delhi,Chinese,Dine-In,8.0,599.63,0.15,4077.48,5.0,33.0,48.0,Credit Card,Completed,719.5559999999999,April
+ORD-0119,2025-08-14,Urban Tandoor,Bhubaneswar,Mexican,Delivery,5.0,971.89,0.15,4130.53,1.0,27.0,74.0,Cash,Completed,728.9174999999999,August
+ORD-0120,2025-08-25,Cafe Aroma,Bengaluru,Indian,Takeaway,5.0,165.94,0.0,829.7,5.0,43.0,48.0,Debit Card,Refunded,0.0,August
+ORD-0121,2025-10-11,Taste of India,Bengaluru,Mexican,Delivery,4.0,440.11,0.1,1584.4,5.0,14.0,17.0,Debit Card,Completed,176.044,October
+ORD-0122,2025-06-25,Momo Street,Mumbai,Italian,Dine-In,4.0,872.54,0.1,3141.14,5.0,38.0,48.0,Credit Card,Completed,349.016,June
+ORD-0123,2025-05-25,Royal Biryani,Kolkata,Continental,Delivery,1.0,963.93,0.2,771.14,3.0,9.0,52.0,Cash,Refunded,192.786,May
+ORD-0124,2025-12-14,Royal Biryani,unknown,North Indian,Delivery,3.0,453.37,0.15,1156.09,2.0,63.0,54.0,Credit Card,Cancelled,204.0165,December
+ORD-0125,2025-03-08,unknown,Mumbai,North Indian,Delivery,7.0,800.71,0.05,5324.72,2.0,47.0,77.0,Cash,Cancelled,280.24850000000004,March
+ORD-0126,2025-09-18,Pizza Point,Bengaluru,Continental,Takeaway,3.0,1145.31,0.05,3264.13,4.0,17.0,48.0,Upi,Completed,171.7965,September
+ORD-0127,2025-02-09,The Curry House,Mumbai,Indian,Delivery,6.0,1061.56,0.15,5413.96,2.0,43.0,58.0,Upi,Completed,955.4039999999999,February
+ORD-0128,2025-04-03,Olive Bistro,Delhi,Mexican,Dine-In,7.0,488.02,0.2,2732.91,2.0,33.0,48.0,Debit Card,Completed,683.2280000000001,April
+ORD-0129,2025-10-01,Green Bowl,Chennai,Mexican,Dine-In,6.0,839.7,0.15,4282.47,4.0,34.0,48.0,Debit Card,Refunded,755.7300000000001,October
+ORD-0130,2025-09-28,Royal Biryani,Delhi,South Indian,Delivery,3.0,1057.76,0.0,3173.28,4.0,60.0,57.0,Wallet,Completed,0.0,September
+ORD-0131,2025-12-31,Olive Bistro,Mumbai,North Indian,Dine-In,3.0,385.53,0.15,983.1,2.0,58.0,48.0,Cash,unknown,173.4885,December
+ORD-0132,2025-08-19,Food Junction,Pune,Indian,Takeaway,1.0,524.03,0.05,497.83,2.0,29.0,48.0,unknown,Completed,26.2015,August
+ORD-0133,2025-01-15,Pizza Point,Mumbai,Continental,Dine-In,3.0,122.9,0.1,331.83,2.0,53.0,48.0,Debit Card,Refunded,36.870000000000005,January
+ORD-0134,2025-01-03,Food Junction,Mumbai,Indian,Takeaway,4.0,1015.16,0.15,3451.54,5.0,38.0,48.0,Cash,Completed,609.096,January
+ORD-0135,2025-05-02,The Curry House,Mumbai,Indian,Dine-In,7.0,795.63,0.15,4734.0,4.0,9.0,48.0,Debit Card,Refunded,835.4114999999999,May
+ORD-0136,2025-10-02,Spice Garden,Hyderabad,Italian,Takeaway,7.0,81.75,0.05,543.64,2.0,41.0,48.0,Upi,Completed,28.6125,October
+ORD-0137,2025-09-26,Pizza Point,Mumbai,Indian,Takeaway,8.0,128.76,0.1,927.07,3.0,21.0,48.0,Credit Card,Completed,103.008,September
+ORD-0138,2025-06-26,Green Bowl,Mumbai,Continental,Dine-In,1.0,474.57,0.05,450.84,2.0,58.0,48.0,Debit Card,Completed,23.7285,June
+ORD-0139,2025-03-11,Urban Tandoor,Bhubaneswar,Indian,Takeaway,4.0,129.06,0.0,516.24,1.0,25.0,48.0,Wallet,Cancelled,0.0,March
+ORD-0140,2025-10-06,Cafe Aroma,Chennai,Indian,Delivery,4.0,400.44,0.0,1601.76,3.0,22.0,25.0,Credit Card,Cancelled,0.0,October
+ORD-0141,2025-07-24,Momo Street,Bhubaneswar,Fast Food,Takeaway,3.0,635.75,0.1,1716.53,3.0,64.0,48.0,Cash,Cancelled,190.72500000000002,July
+ORD-0142,2025-02-10,Royal Biryani,Delhi,North Indian,Takeaway,2.0,169.68,0.2,271.49,3.0,24.0,48.0,Wallet,Cancelled,67.872,February
+ORD-0143,2025-03-27,Momo Street,Bhubaneswar,Continental,Takeaway,1.0,894.03,0.05,849.33,5.0,32.0,48.0,Cash,Completed,44.7015,March
+ORD-0144,2025-12-10,Burger Hub,Kolkata,Continental,Delivery,3.0,1147.12,0.0,3441.36,5.0,48.0,66.0,Cash,Completed,0.0,December
+ORD-0145,2025-02-04,Green Bowl,Pune,Continental,Takeaway,1.0,757.71,0.2,606.17,4.0,65.0,48.0,Credit Card,Cancelled,151.542,February
+ORD-0146,2025-02-09,South Spice,Delhi,Continental,Takeaway,6.0,807.51,0.0,4845.06,1.0,6.0,48.0,Debit Card,Refunded,0.0,February
+ORD-0147,2025-07-18,Food Junction,Mumbai,North Indian,Takeaway,8.0,320.32,0.15,2178.18,3.0,49.0,48.0,Upi,Completed,384.38399999999996,July
+ORD-0148,2025-03-11,olive bistro,Mumbai,Mexican,Dine-In,8.0,1196.93,0.2,7660.35,3.0,47.0,48.0,Cash,Refunded,1915.0880000000002,March
+ORD-0149,2025-10-05,The Curry House,Chennai,Italian,Delivery,3.0,968.94,0.15,2470.8,2.0,12.0,35.0,Upi,Completed,436.023,October
+ORD-0150,2025-09-10,Spice Garden,Pune,Continental,Takeaway,3.0,765.38,0.0,2296.14,1.0,24.0,48.0,Debit Card,Refunded,0.0,September
+ORD-0151,2025-07-30,Taste of India,Kolkata,Chinese,Dine-In,6.0,799.42,0.1,4316.87,4.0,36.0,48.0,Upi,Refunded,479.652,July
+ORD-0152,2025-11-24,South Spice,Delhi,Italian,Takeaway,1.0,1011.16,0.15,859.49,2.0,24.0,48.0,Upi,Completed,151.67399999999998,November
+ORD-0153,2025-12-30,Green Bowl,Pune,North Indian,Dine-In,5.0,299.86,0.15,1274.41,3.0,13.0,48.0,Wallet,Refunded,224.895,December
+ORD-0154,2025-02-17,dragon wok,Delhi,Italian,Dine-In,6.0,1023.63,0.15,5220.51,1.0,57.0,48.0,Cash,Completed,921.2669999999999,February
+ORD-0155,2025-11-25,Taste of India,Chennai,South Indian,Delivery,7.0,772.28,0.0,5405.96,4.0,61.0,90.0,Wallet,Completed,0.0,November
+ORD-0156,2025-11-25,unknown,Bhubaneswar,South Indian,Delivery,7.0,413.13,0.0,2891.91,1.0,15.0,66.0,Debit Card,Cancelled,0.0,November
+ORD-0157,2025-08-26,Green Bowl,Pune,Italian,Takeaway,6.0,902.3,0.05,5143.11,3.0,13.0,48.0,Wallet,Refunded,270.69,August
+ORD-0158,2025-02-24,Pizza Point,Hyderabad,Mexican,Dine-In,5.0,583.55,0.0,2917.75,1.0,8.0,48.0,Debit Card,Refunded,0.0,February
+ORD-0159,2025-08-03,Green Bowl,Delhi,Continental,Delivery,6.0,292.61,0.0,1755.66,4.0,37.0,69.0,Debit Card,Completed,0.0,August
+ORD-0160,2025-09-12,Spice Garden,Mumbai,Fast Food,Delivery,8.0,1162.69,0.0,9301.52,5.0,27.0,16.0,Cash,Completed,0.0,September
+ORD-0161,2025-09-11,South Spice,Bhubaneswar,North Indian,Delivery,1.0,1028.83,0.1,925.95,2.0,61.0,43.0,Credit Card,Cancelled,102.883,September
+ORD-0162,2025-07-07,Spice Garden,Kolkata,Indian,Delivery,4.0,486.03,0.05,1846.91,1.0,29.0,74.0,Debit Card,Refunded,97.206,July
+ORD-0163,2025-05-24,Olive Bistro,Mumbai,Italian,Dine-In,7.0,497.98,0.05,3311.57,5.0,65.0,48.0,Upi,Completed,174.293,May
+ORD-0164,2025-11-05,Dragon Wok,Kolkata,Indian,Dine-In,1.0,233.48,0.05,221.81,4.0,38.0,48.0,Upi,Refunded,11.674,November
+ORD-0165,2025-09-21,Coastal Treat,Pune,Continental,Dine-In,7.0,1189.49,0.2,6661.14,3.0,42.0,48.0,Wallet,Refunded,1665.286,September
+ORD-0166,2025-09-30,Cafe Aroma,Chennai,Mexican,Dine-In,6.0,450.99,0.0,2705.94,4.0,42.0,48.0,Cash,Refunded,0.0,September
+ORD-0167,2025-08-31,The Curry House,Hyderabad,Indian,Delivery,8.0,270.97,0.2,1734.21,5.0,54.0,58.0,Upi,Completed,433.5520000000001,August
+ORD-0168,2025-01-17,South Spice,Mumbai,South Indian,Dine-In,8.0,431.34,0.0,3450.72,4.0,49.0,48.0,Debit Card,Refunded,0.0,January
+ORD-0169,2025-11-10,Food Junction,Bhubaneswar,Indian,Delivery,3.0,660.93,0.15,1685.37,3.0,47.0,71.0,Wallet,Cancelled,297.4185,November
+ORD-0170,2025-06-10,Coastal Treat,Bhubaneswar,Continental,Delivery,6.0,836.97,0.2,4017.46,3.0,44.0,71.0,Upi,Completed,1004.364,June
+ORD-0171,2025-05-23,Dragon Wok,Chennai,South Indian,Takeaway,5.0,869.49,0.2,3477.96,4.0,25.0,48.0,Credit Card,Refunded,869.49,May
+ORD-0172,2025-05-21,The Curry House,Mumbai,Fast Food,Takeaway,6.0,1149.16,0.0,6894.96,3.0,7.0,48.0,Cash,Completed,0.0,May
+ORD-0173,2025-08-15,Burger Hub,Chennai,Mexican,Dine-In,4.0,1007.31,0.05,3827.78,5.0,49.0,48.0,Upi,Completed,201.462,August
+ORD-0174,2025-11-12,Momo Street,Hyderabad,South Indian,Dine-In,4.0,794.5,0.0,3178.0,1.0,31.0,48.0,Debit Card,Completed,0.0,November
+ORD-0175,2025-12-15,Taste of India,Delhi,Indian,Delivery,3.0,535.74,0.1,1446.5,4.0,46.0,35.0,Credit Card,Completed,160.722,December
+ORD-0160,2025-05-27,Burger Hub,Bengaluru,Chinese,Delivery,4.0,679.37,0.2,2173.98,3.0,63.0,32.0,Debit Card,Completed,543.496,May
+ORD-0177,2025-01-19,Olive Bistro,Kolkata,Mexican,Dine-In,5.0,1061.95,0.0,5309.75,3.0,41.0,48.0,Credit Card,Completed,0.0,January
+ORD-0178,2025-08-21,Burger Hub,Bhubaneswar,Italian,Delivery,8.0,385.58,0.0,3084.64,3.0,15.0,68.0,Credit Card,Completed,0.0,August
+ORD-0179,2025-01-08,Momo Street,Pune,North Indian,Delivery,4.0,276.55,0.2,884.96,4.0,57.0,64.0,Wallet,Completed,221.24,January
+ORD-0180,2025-02-14,Royal Biryani,unknown,Italian,Dine-In,8.0,442.43,0.0,3539.44,1.0,21.0,48.0,Upi,Cancelled,0.0,February
+ORD-0181,2025-05-17,Pizza Point,Chennai,Indian,Takeaway,6.0,855.9,0.0,5135.4,1.0,36.0,48.0,Upi,Cancelled,0.0,May
+ORD-0182,2025-12-18,Dragon Wok,Chennai,Chinese,Delivery,5.0,491.65,0.0,2458.25,2.0,240.0,71.0,Upi,Cancelled,0.0,December
+ORD-0183,2025-11-07,Pizza Point,Kolkata,Mexican,Delivery,4.0,933.28,0.2,2986.5,5.0,60.0,20.0,Wallet,Cancelled,746.624,November
+ORD-0184,2025-09-28,MOMO STREET,Pune,Chinese,Delivery,2.0,149.17,0.15,253.59,5.0,17.0,83.0,Wallet,Completed,44.751,September
+ORD-0185,2025-03-26,Pizza Point,Bhubaneswar,Chinese,Delivery,4.0,882.95,0.1,3178.62,1.0,62.0,75.0,Debit Card,Completed,353.18000000000006,March
+ORD-0186,2025-08-21,Coastal Treat,Kolkata,Mexican,Delivery,1.0,705.85,0.2,564.68,3.0,36.0,12.0,Debit Card,Completed,141.17000000000002,August
+ORD-0187,2025-01-02,Momo Street,Hyderabad,Chinese,Dine-In,7.0,465.87,0.0,3261.09,5.0,8.0,48.0,Debit Card,Completed,0.0,January
+ORD-0188,2025-05-27,Royal Biryani,Delhi,Italian,Delivery,7.0,499.4,0.1,3146.22,4.0,60.0,58.0,Debit Card,Completed,349.58,May
+ORD-0189,2025-12-16,Burger Hub,Delhi,Continental,Dine-In,3.0,1191.99,0.1,3218.37,5.0,13.0,48.0,Cash,Completed,357.59700000000004,December
+ORD-0190,2025-06-02,Cafe Aroma,Kolkata,Fast Food,Dine-In,4.0,595.9,0.0,2383.6,3.0,17.0,48.0,Cash,Cancelled,0.0,June
+ORD-0191,2025-11-11,Taste of India,Bengaluru,South Indian,Dine-In,2.0,193.0,0.0,386.0,4.0,43.0,48.0,Upi,Completed,0.0,November
+ORD-0192,2025-07-25,Cafe Aroma,Hyderabad,South Indian,Dine-In,3.0,644.36,0.05,1836.43,2.0,36.0,48.0,Wallet,unknown,96.654,July
+ORD-0193,2025-12-11,Olive Bistro,Pune,South Indian,Takeaway,3.0,1183.98,0.15,3019.15,2.0,31.0,48.0,Credit Card,Completed,532.7909999999999,December
+ORD-0194,2025-10-13,South Spice,Delhi,Fast Food,Delivery,8.0,132.51,0.05,1007.08,4.0,55.0,77.0,Credit Card,Cancelled,53.004,October
+ORD-0195,2025-07-29,unknown,unknown,Fast Food,Dine-In,8.0,349.88,0.0,2799.04,3.0,59.0,48.0,Debit Card,Completed,0.0,July
+ORD-0196,2025-10-15,Royal Biryani,Kolkata,Italian,Takeaway,4.0,365.6,0.05,1389.28,1.0,64.0,48.0,Credit Card,Completed,73.12,October
+ORD-0197,2025-10-02,Momo Street,Hyderabad,Indian,Takeaway,7.0,834.51,0.15,4965.33,1.0,60.0,48.0,Upi,Refunded,876.2354999999999,October
+ORD-0198,2025-12-10,Dragon Wok,Hyderabad,Mexican,Dine-In,6.0,419.57,0.0,2517.42,3.0,64.0,48.0,Cash,Cancelled,0.0,December
+ORD-0199,2025-05-05,Momo Street,Hyderabad,Fast Food,Dine-In,6.0,948.58,0.1,5122.33,4.0,39.0,48.0,Credit Card,Completed,569.148,May
+ORD-0200,2025-07-04,Dragon Wok,Bhubaneswar,Mexican,Dine-In,8.0,933.02,0.05,7090.95,2.0,28.0,48.0,Debit Card,Completed,373.208,July
+ORD-0201,2025-10-16,Olive Bistro,Hyderabad,Italian,Dine-In,5.0,699.71,0.15,2973.77,0.0,51.0,48.0,Credit Card,Completed,524.7825,October
+ORD-0202,2025-04-11,Pizza Point,Hyderabad,Fast Food,Delivery,4.0,639.22,0.2,2045.5,3.0,21.0,72.0,Debit Card,Cancelled,511.37600000000003,April
+ORD-0203,2025-03-28,Momo Street,Pune,Italian,Dine-In,8.0,286.13,0.15,1945.68,1.0,38.0,48.0,Cash,Completed,343.356,March
+ORD-0204,2025-01-04,Royal Biryani,Delhi,South Indian,Dine-In,3.0,90.24,0.15,230.11,4.0,28.0,48.0,Wallet,unknown,40.608,January
+ORD-0205,2025-09-05,Burger Hub,Bhubaneswar,Indian,Dine-In,7.0,93.27,0.15,554.96,3.0,39.0,48.0,Cash,Refunded,97.9335,September
+ORD-0206,2025-12-24,Burger Hub,Kolkata,Italian,Dine-In,2.0,667.31,0.0,1334.62,2.0,44.0,48.0,Credit Card,Completed,0.0,December
+ORD-0207,2025-07-23,Urban Tandoor,Pune,Fast Food,Takeaway,4.0,1189.06,0.0,4756.24,3.0,48.0,48.0,Cash,Completed,0.0,July
+ORD-0208,2025-07-27,Royal Biryani,Kolkata,Mexican,Dine-In,1.0,867.19,0.0,867.19,4.0,59.0,48.0,Credit Card,Refunded,0.0,July
+ORD-0209,2025-02-18,Food Junction,Bengaluru,South Indian,Dine-In,8.0,383.63,0.0,3069.04,3.0,62.0,48.0,unknown,Completed,0.0,February
+ORD-0210,2025-01-09,Green Bowl,Delhi,Fast Food,Dine-In,5.0,261.94,0.0,1309.7,5.0,58.0,48.0,Wallet,Completed,0.0,January
+ORD-0211,2025-07-16,TASTE OF INDIA,Delhi,Chinese,Delivery,6.0,140.14,0.1,756.76,2.0,58.0,19.0,Credit Card,Refunded,84.084,July
+ORD-0212,2025-11-11,South Spice,Kolkata,Continental,Dine-In,5.0,957.57,0.1,4309.07,3.0,19.0,48.0,Wallet,Cancelled,478.7850000000001,November
+ORD-0213,2025-08-10,Coastal Treat,Kolkata,Chinese,Delivery,5.0,973.82,0.2,3895.28,1.0,10.0,44.0,Upi,Cancelled,973.8200000000002,August
+ORD-0214,2025-12-31,Taste of India,Delhi,Fast Food,Takeaway,6.0,199.34,0.0,1196.04,3.0,33.0,48.0,Credit Card,Completed,0.0,December
+ORD-0215,2025-03-09,Urban Tandoor,Delhi,Fast Food,Takeaway,7.0,195.69,0.0,1369.83,3.0,40.0,48.0,Wallet,Refunded,0.0,March
+ORD-0216,2025-06-16,Olive Bistro,Kolkata,Indian,Takeaway,7.0,514.34,0.0,3600.38,5.0,62.0,48.0,Wallet,Refunded,0.0,June
+ORD-0217,2025-03-28,Burger Hub,Kolkata,Italian,Dine-In,5.0,417.27,0.1,1877.71,2.0,9.0,48.0,Debit Card,Completed,208.635,March
+ORD-0218,2025-08-04,The Curry House,Bhubaneswar,Chinese,Takeaway,5.0,1137.53,0.2,4550.12,4.0,43.0,48.0,Debit Card,Completed,1137.53,August
+ORD-0219,2025-03-11,The Curry House,Bengaluru,Fast Food,Takeaway,7.0,980.57,0.05,6520.79,4.0,26.0,48.0,Wallet,Completed,343.19950000000006,March
+ORD-0220,2025-06-03,Pizza Point,Hyderabad,Mexican,Takeaway,3.0,1160.32,0.05,3306.91,3.0,52.0,48.0,Wallet,Completed,174.048,June
+ORD-0221,2025-06-16,Royal Biryani,Chennai,Fast Food,Takeaway,2.0,1123.92,0.0,2247.84,5.0,39.0,48.0,Wallet,Completed,0.0,June
+ORD-0222,2025-08-25,Momo Street,Hyderabad,Mexican,Takeaway,2.0,997.24,0.1,1795.03,4.0,13.0,48.0,Upi,Completed,199.448,August
+ORD-0223,2025-12-04,Coastal Treat,Kolkata,Fast Food,Dine-In,8.0,1189.58,0.1,8564.98,5.0,30.0,48.0,Wallet,Completed,951.664,December
+ORD-0224,2025-07-04,Momo Street,Mumbai,Chinese,Dine-In,6.0,266.3,0.15,1358.13,1.0,41.0,48.0,Credit Card,Cancelled,239.67000000000002,July
+ORD-0225,2025-02-24,Spice Garden,Mumbai,North Indian,Dine-In,4.0,579.27,0.1,2085.37,3.0,54.0,48.0,Credit Card,Completed,231.708,February
+ORD-0226,2025-09-05,Urban Tandoor,Chennai,Fast Food,Dine-In,2.0,1011.08,0.2,1617.73,2.0,27.0,48.0,Credit Card,Cancelled,404.432,September
+ORD-0227,2025-04-16,Dragon Wok,Bhubaneswar,Continental,Takeaway,2.0,570.75,0.2,913.2,4.0,25.0,48.0,Credit Card,Completed,228.3,April
+ORD-0228,2025-12-30,Urban Tandoor,Bengaluru,Continental,Delivery,2.0,838.4,0.0,1676.8,2.0,38.0,32.0,Wallet,Completed,0.0,December
+ORD-0229,2025-06-19,Dragon Wok,Kolkata,Mexican,Dine-In,7.0,785.33,0.0,5497.31,4.0,30.0,48.0,Wallet,Completed,0.0,June
+ORD-0230,2025-08-19,South Spice,Kolkata,Fast Food,Dine-In,4.0,310.48,0.2,993.54,1.0,41.0,48.0,Wallet,Completed,248.38400000000001,August
+ORD-0231,2025-07-07,Pizza Point,Hyderabad,Mexican,Dine-In,5.0,831.19,0.1,3740.36,5.0,45.0,48.0,Wallet,Cancelled,415.5950000000001,July
+ORD-0232,2025-11-09,Royal Biryani,Mumbai,Continental,Takeaway,8.0,771.45,0.2,4937.28,3.0,63.0,48.0,Upi,Completed,1234.3200000000002,November
+ORD-0233,2025-03-02,Green Bowl,Chennai,Chinese,Dine-In,6.0,856.65,0.15,4368.91,4.0,31.0,48.0,Wallet,Cancelled,770.9849999999999,March
+ORD-0234,2025-08-05,Coastal Treat,Bhubaneswar,Italian,Delivery,3.0,628.4,0.0,1885.2,2.0,25.0,67.0,Wallet,Completed,0.0,August
+ORD-0235,2025-07-03,Spice Garden,Bhubaneswar,Italian,Dine-In,7.0,1159.49,0.15,6898.97,4.0,31.0,48.0,Debit Card,Cancelled,1217.4645,July
+ORD-0236,2025-09-08,Coastal Treat,Mumbai,Indian,Dine-In,5.0,116.62,0.0,583.1,5.0,23.0,48.0,Debit Card,Refunded,0.0,September
+ORD-0237,2025-09-11,Dragon Wok,Mumbai,Chinese,Takeaway,6.0,687.09,0.0,4122.54,4.0,39.0,48.0,Debit Card,Completed,0.0,September
+ORD-0238,2025-12-01,Taste of India,unknown,North Indian,Dine-In,8.0,374.35,0.0,2994.8,4.0,60.0,48.0,Upi,Completed,0.0,December
+ORD-0239,2025-10-29,Momo Street,Pune,Fast Food,Dine-In,3.0,959.03,0.0,2877.09,1.0,36.0,48.0,Wallet,Completed,0.0,October
+ORD-0240,2025-11-02,Dragon Wok,Delhi,Continental,Delivery,5.0,660.48,0.05,1919.24,5.0,62.0,22.0,Upi,Cancelled,165.12,November
+ORD-0241,2025-01-31,The Curry House,Delhi,Italian,Dine-In,3.0,876.76,0.0,2630.28,4.0,36.0,48.0,Wallet,Completed,0.0,January
+ORD-0242,2025-11-18,Royal Biryani,Kolkata,Mexican,Dine-In,2.0,531.19,0.2,849.9,3.0,49.0,48.0,Debit Card,Cancelled,212.47600000000003,November
+ORD-0243,2025-06-17,South Spice,Bengaluru,Chinese,Delivery,8.0,791.02,0.2,5062.53,3.0,59.0,18.0,Wallet,Cancelled,1265.632,June
+ORD-0244,2025-04-22,Royal Biryani,Hyderabad,Mexican,Takeaway,6.0,1007.74,0.05,5744.12,5.0,41.0,48.0,Wallet,unknown,302.32200000000006,April
+ORD-0245,2025-06-25,Food Junction,Bengaluru,Indian,Dine-In,8.0,98.24,0.0,785.92,4.0,34.0,48.0,Debit Card,Completed,0.0,June
+ORD-0246,2025-12-19,Food Junction,Delhi,North Indian,Dine-In,5.0,184.54,0.05,876.56,3.0,10.0,48.0,Upi,Completed,46.135,December
+ORD-0247,2025-07-22,Burger Hub,Chennai,South Indian,Takeaway,2.0,868.14,0.0,1736.28,2.0,35.0,48.0,Upi,Refunded,0.0,July
+ORD-0248,2025-04-26,Dragon Wok,Bhubaneswar,Indian,Dine-In,6.0,995.16,0.1,5373.86,2.0,35.0,48.0,Upi,Cancelled,597.096,April
+ORD-0249,2025-02-15,Momo Street,Mumbai,Chinese,Takeaway,6.0,1066.71,0.0,6400.26,4.0,54.0,48.0,Upi,Completed,0.0,February
+ORD-0250,2025-09-29,South Spice,Bengaluru,Italian,Takeaway,6.0,889.12,0.2,4267.78,2.0,63.0,48.0,Wallet,Cancelled,1066.9440000000002,September
+ORD-0251,2025-04-22,Urban Tandoor,Mumbai,Italian,Dine-In,7.0,473.72,0.1,2984.44,3.0,55.0,48.0,Upi,Completed,331.60400000000004,April
+ORD-0252,2025-11-27,Urban Tandoor,Hyderabad,North Indian,Delivery,1.0,1029.64,0.2,823.71,3.0,18.0,76.0,Wallet,Refunded,205.92800000000003,November
+ORD-0253,2025-04-07,Momo Street,Kolkata,North Indian,Delivery,1.0,957.86,0.0,957.86,4.0,29.0,24.0,Upi,Cancelled,0.0,April
+ORD-0254,2025-11-23,South Spice,Mumbai,Indian,Takeaway,6.0,227.82,0.15,1161.88,3.0,28.0,48.0,Debit Card,Completed,205.038,November
+ORD-0255,2025-01-09,South Spice,Mumbai,Indian,Takeaway,4.0,124.61,0.0,498.44,4.0,37.0,48.0,unknown,Cancelled,0.0,January
+ORD-0256,2025-08-05,Momo Street,Kolkata,Chinese,Delivery,3.0,390.76,0.05,1113.67,1.0,37.0,36.0,Upi,Refunded,58.614000000000004,August
+ORD-0257,2025-06-17,Royal Biryani,Mumbai,North Indian,Delivery,7.0,897.55,0.0,6282.85,3.0,20.0,21.0,Debit Card,Completed,0.0,June
+ORD-0258,2025-08-21,South Spice,Bengaluru,unknown,Delivery,3.0,213.78,0.2,513.07,2.0,49.0,11.0,Upi,Cancelled,128.268,August
+ORD-0259,2025-06-27,Dragon Wok,Chennai,Italian,Takeaway,3.0,919.75,0.05,2621.29,1.0,54.0,48.0,Credit Card,Cancelled,137.9625,June
+ORD-0260,2025-05-20,Dragon Wok,Mumbai,North Indian,Delivery,2.0,660.48,0.15,1080.67,3.0,8.0,73.0,Wallet,Completed,198.144,May
+ORD-0261,2025-07-08,Coastal Treat,Chennai,Chinese,Delivery,2.0,335.81,0.15,570.88,1.0,7.0,11.0,Upi,Completed,100.743,July
+ORD-0262,2025-08-30,Pizza Point,Kolkata,Italian,Dine-In,1.0,699.21,0.2,559.37,4.0,19.0,48.0,Upi,Cancelled,139.842,August
+ORD-0263,2025-06-13,The Curry House,Mumbai,Continental,Dine-In,1.0,280.87,0.15,238.74,1.0,30.0,48.0,Debit Card,unknown,42.1305,June
+ORD-0264,2025-06-09,Pizza Point,Mumbai,Mexican,Dine-In,6.0,304.75,0.15,1554.22,3.0,52.0,48.0,Debit Card,Completed,274.275,June
+ORD-0265,2025-10-30,Cafe Aroma,Hyderabad,South Indian,Dine-In,1.0,1124.29,0.0,1124.29,3.0,39.0,48.0,Cash,Completed,0.0,October
+ORD-0266,2025-01-01,Taste of India,Kolkata,North Indian,Dine-In,4.0,673.39,0.0,2693.56,4.0,36.0,48.0,Upi,Completed,0.0,January
+ORD-0267,2025-02-17,Spice Garden,Hyderabad,Fast Food,Delivery,6.0,593.47,0.2,2848.66,1.0,42.0,22.0,Wallet,Completed,712.1640000000001,February
+ORD-0268,2025-11-23,OLIVE BISTRO,Kolkata,unknown,Delivery,1.0,567.18,0.0,567.18,2.0,23.0,43.0,Credit Card,Cancelled,0.0,November
+ORD-0269,2025-12-25,Olive Bistro,Pune,Continental,Takeaway,5.0,341.64,0.0,1708.2,2.0,54.0,48.0,Upi,Completed,0.0,December
+ORD-0270,2025-03-26,Cafe Aroma,Bhubaneswar,Continental,Takeaway,2.0,680.24,0.0,1360.48,4.0,24.0,48.0,Credit Card,Completed,0.0,March
+ORD-0271,2025-02-16,Coastal Treat,Chennai,Indian,Dine-In,6.0,246.12,0.2,1181.38,2.0,27.0,48.0,Wallet,Completed,295.344,February
+ORD-0272,2025-12-13,The Curry House,Chennai,Italian,Dine-In,7.0,1037.15,0.15,6171.04,5.0,20.0,48.0,Debit Card,Completed,1089.0075000000002,December
+ORD-0273,2025-03-13,Urban Tandoor,Bengaluru,Indian,Dine-In,3.0,301.91,0.1,815.16,3.0,48.0,48.0,Wallet,Refunded,90.57300000000001,March
+ORD-0274,2025-05-13,Food Junction,Mumbai,unknown,Dine-In,4.0,1090.8,0.1,3926.88,2.0,36.0,48.0,Cash,Completed,436.32,May
+ORD-0275,2025-08-25,Spice Garden,Delhi,Fast Food,Delivery,7.0,635.66,0.1,4004.66,4.0,16.0,55.0,Upi,Completed,444.962,August
+ORD-0276,2025-05-21,The Curry House,Bhubaneswar,Italian,Dine-In,4.0,804.95,0.1,2897.82,4.0,61.0,48.0,unknown,Completed,321.98,May
+ORD-0277,2025-05-24,Royal Biryani,Delhi,Fast Food,Dine-In,4.0,786.44,0.15,2673.9,1.0,29.0,48.0,Debit Card,Refunded,471.86400000000003,May
+ORD-0278,2025-09-06,Pizza Point,Pune,Fast Food,Takeaway,3.0,109.19,0.15,278.43,2.0,6.0,48.0,Cash,Cancelled,49.1355,September
+ORD-0279,2025-09-29,Pizza Point,Hyderabad,Italian,Dine-In,4.0,815.69,0.05,3099.62,5.0,57.0,48.0,Upi,Refunded,163.13800000000003,September
+ORD-0280,2025-07-18,Pizza Point,Delhi,Italian,Dine-In,6.0,982.96,0.2,4718.21,3.0,63.0,48.0,Credit Card,Refunded,1179.5520000000001,July
+ORD-0282,2025-01-11,Dragon Wok,Bhubaneswar,Indian,Takeaway,4.0,983.22,0.05,3736.24,2.0,63.0,48.0,Cash,Completed,196.644,January
+ORD-0283,2025-03-17,South Spice,Delhi,Chinese,Delivery,6.0,1155.83,0.05,6588.23,4.0,42.0,22.0,Credit Card,Completed,346.749,March
+ORD-0284,2025-06-15,Coastal Treat,Delhi,Fast Food,Delivery,8.0,807.08,0.0,6456.64,5.0,49.0,88.0,Credit Card,Completed,0.0,June
+ORD-0285,2025-12-07,South Spice,Delhi,Fast Food,Takeaway,5.0,222.63,0.2,890.52,1.0,65.0,48.0,Wallet,Completed,222.63000000000002,December
+ORD-0287,2025-06-13,Coastal Treat,Mumbai,Continental,Takeaway,1.0,377.04,0.0,377.04,1.0,27.0,48.0,Cash,Completed,0.0,June
+ORD-0288,2025-01-25,Royal Biryani,Bhubaneswar,Fast Food,Dine-In,7.0,632.25,0.1,3983.18,3.0,39.0,48.0,Cash,Cancelled,442.57500000000005,January
+ORD-0289,2025-10-23,BURGER HUB,Hyderabad,Italian,Takeaway,2.0,975.1,0.0,1950.2,3.0,6.0,48.0,Credit Card,Completed,0.0,October
+ORD-0290,2025-02-07,Pizza Point,Delhi,Fast Food,Dine-In,2.0,692.69,0.0,1385.38,3.0,43.0,48.0,Cash,Cancelled,0.0,February
+ORD-0291,2025-12-01,Coastal Treat,Kolkata,Italian,Dine-In,2.0,450.83,0.0,901.66,4.0,49.0,48.0,Credit Card,Completed,0.0,December
+ORD-0292,2025-05-02,Urban Tandoor,Bengaluru,Fast Food,Delivery,8.0,252.02,0.05,1915.35,1.0,32.0,21.0,Credit Card,Refunded,100.808,May
+ORD-0293,2025-09-03,Green Bowl,Mumbai,Indian,Dine-In,3.0,794.77,0.0,2384.31,4.0,59.0,48.0,Credit Card,Cancelled,0.0,September
+ORD-0294,2025-08-30,cafe aroma,Chennai,Chinese,Delivery,7.0,287.07,0.1,1808.54,3.0,16.0,67.0,Cash,Completed,200.949,August
+ORD-0295,2025-08-14,Cafe Aroma,Chennai,South Indian,Takeaway,1.0,249.27,0.2,199.42,1.0,36.0,48.0,Wallet,unknown,49.854000000000006,August
+ORD-0296,2025-10-29,Green Bowl,Bengaluru,Fast Food,Delivery,7.0,1161.5,0.2,6504.4,4.0,41.0,40.0,Debit Card,Completed,1626.1000000000001,October
+ORD-0297,2025-02-10,Royal Biryani,Bengaluru,Italian,Dine-In,8.0,273.62,0.0,2188.96,3.0,56.0,48.0,Upi,Completed,0.0,February
+ORD-0298,2025-08-05,Urban Tandoor,Kolkata,South Indian,Delivery,3.0,660.48,0.05,2890.47,3.0,63.0,18.0,Cash,Cancelled,99.072,August
+ORD-0299,2025-10-12,Royal Biryani,Pune,North Indian,Delivery,5.0,1107.22,0.0,8857.76,5.0,42.0,76.0,Debit Card,Completed,0.0,October
+ORD-0300,2025-08-01,Coastal Treat,Delhi,Chinese,Dine-In,2.0,960.04,0.15,1632.07,3.0,61.0,48.0,Credit Card,Cancelled,288.012,August
+ORD-0301,2025-12-02,Cafe Aroma,Bhubaneswar,Indian,Dine-In,5.0,531.33,0.15,2258.15,5.0,48.0,48.0,Cash,Cancelled,398.4975,December
+ORD-0302,2025-06-19,Momo Street,Hyderabad,Indian,Delivery,8.0,1111.34,0.05,8446.18,1.0,26.0,48.0,Credit Card,Completed,444.536,June
+ORD-0303,2025-09-09,Olive Bistro,Mumbai,South Indian,Dine-In,15.0,1171.13,0.1,5270.09,3.0,22.0,48.0,Wallet,Completed,1756.6950000000002,September
+ORD-0304,2025-04-07,Cafe Aroma,Hyderabad,Fast Food,Delivery,8.0,930.63,0.05,7072.79,1.0,37.0,30.0,Cash,Completed,372.252,April
+ORD-0305,2025-12-30,Dragon Wok,Kolkata,Italian,Delivery,1.0,274.59,0.0,274.59,3.0,20.0,14.0,Debit Card,Completed,0.0,December
+ORD-0306,2025-07-04,Momo Street,Hyderabad,North Indian,Takeaway,8.0,645.74,0.2,4132.74,1.0,48.0,48.0,Upi,Completed,1033.184,July
+ORD-0307,2025-09-08,South Spice,unknown,Italian,Takeaway,6.0,465.56,0.05,2653.69,1.0,23.0,48.0,Debit Card,Completed,139.668,September
+ORD-0308,2025-03-25,Olive Bistro,Hyderabad,South Indian,Delivery,4.0,839.02,0.05,3188.28,4.0,37.0,12.0,Cash,Cancelled,167.804,March
+ORD-0309,2025-03-09,Burger Hub,Delhi,Indian,Dine-In,5.0,761.35,0.05,3616.41,3.0,32.0,48.0,Credit Card,Cancelled,190.3375,March
+ORD-0310,2025-05-10,Green Bowl,Bhubaneswar,North Indian,Delivery,7.0,734.63,0.0,5142.41,5.0,47.0,57.0,Wallet,Refunded,0.0,May
+ORD-0311,2025-11-08,The Curry House,Chennai,Chinese,Takeaway,2.0,456.64,0.05,867.62,3.0,60.0,48.0,Credit Card,Completed,45.664,November
+ORD-0312,2025-04-07,Coastal Treat,Hyderabad,Indian,Delivery,7.0,819.79,0.2,4590.82,2.0,51.0,13.0,Debit Card,Completed,1147.706,April
+ORD-0313,2025-05-13,Food Junction,Kolkata,Fast Food,Takeaway,1.0,732.99,0.15,623.04,2.0,26.0,48.0,Wallet,Cancelled,109.9485,May
+ORD-0463,2025-10-12,Pizza Point,Chennai,Italian,Delivery,3.0,409.04,0.1,1104.41,2.0,52.0,43.0,Wallet,Completed,122.71200000000002,October
+ORD-0315,2025-12-15,Food Junction,Pune,Chinese,Dine-In,5.0,330.13,0.05,1881.74,4.0,55.0,48.0,Credit Card,Completed,82.53250000000001,December
+ORD-0316,2025-10-27,The Curry House,Bhubaneswar,Chinese,Takeaway,1.0,1050.36,0.15,892.81,5.0,65.0,48.0,Debit Card,Completed,157.55399999999997,October
+ORD-0317,2025-09-14,Urban Tandoor,Kolkata,North Indian,Takeaway,1.0,1055.35,0.0,1055.35,2.0,17.0,48.0,Debit Card,Refunded,0.0,September
+ORD-0318,2025-08-23,Coastal Treat,Pune,Italian,Dine-In,8.0,660.48,0.0,3620.32,3.0,45.0,48.0,Cash,Cancelled,0.0,August
+ORD-0319,2025-05-21,Green Bowl,Delhi,Italian,Takeaway,2.0,224.93,0.1,404.87,4.0,30.0,48.0,Debit Card,Cancelled,44.986000000000004,May
+ORD-0320,2025-01-03,Spice Garden,unknown,Continental,Dine-In,6.0,927.67,0.15,4731.12,2.0,6.0,48.0,Upi,Completed,834.9029999999999,January
+ORD-0321,2025-12-22,Food Junction,Pune,North Indian,Dine-In,2.0,509.58,0.15,866.29,3.0,15.0,48.0,Cash,Completed,152.874,December
+ORD-0322,2025-05-29,Cafe Aroma,Pune,Fast Food,Delivery,3.0,463.86,0.1,1252.42,3.0,53.0,34.0,Upi,Cancelled,139.158,May
+ORD-0323,2025-01-10,Green Bowl,Hyderabad,Italian,Dine-In,1.0,740.46,0.0,740.46,1.0,28.0,48.0,Debit Card,Completed,0.0,January
+ORD-0324,2025-10-01,South Spice,Bengaluru,Indian,Delivery,2.0,812.0,0.0,1624.0,1.0,49.0,24.0,Debit Card,Cancelled,0.0,October
+ORD-0325,2025-07-14,Urban Tandoor,Chennai,Mexican,Delivery,5.0,310.15,0.2,744.36,1.0,24.0,63.0,Cash,Refunded,310.15000000000003,July
+ORD-0326,2025-05-19,South Spice,Delhi,Fast Food,Dine-In,2.0,396.63,0.0,793.26,3.0,17.0,48.0,Credit Card,Refunded,0.0,May
+ORD-0327,2025-04-14,Pizza Point,Kolkata,North Indian,Dine-In,1.0,693.92,0.0,693.92,4.0,36.0,48.0,Cash,Completed,0.0,April
+ORD-0328,2025-12-10,Urban Tandoor,Mumbai,Mexican,Dine-In,2.0,953.07,0.0,1906.14,1.0,62.0,300.0,Upi,Cancelled,0.0,December
+ORD-0329,2025-06-01,The Curry House,Bhubaneswar,Indian,Dine-In,3.0,1059.04,0.05,3018.26,3.0,56.0,48.0,Debit Card,Completed,158.856,June
+ORD-0330,2025-02-18,Olive Bistro,Bengaluru,Indian,Dine-In,3.0,448.1,0.1,1209.87,3.0,22.0,48.0,Credit Card,Completed,134.43000000000004,February
+ORD-0331,2025-04-04,Urban Tandoor,Kolkata,Fast Food,Takeaway,5.0,1015.99,0.2,4063.96,4.0,56.0,48.0,Upi,Completed,1015.99,April
+ORD-0332,2025-03-09,Momo Street,Bengaluru,Italian,Dine-In,7.0,1100.57,0.1,6933.59,5.0,48.0,48.0,Upi,Refunded,770.399,March
+ORD-0333,2025-07-14,Taste of India,Pune,Indian,Delivery,3.0,621.05,0.1,1676.83,1.0,61.0,62.0,Debit Card,Completed,186.315,July
+ORD-0334,2025-02-02,The Curry House,Pune,Indian,Delivery,4.0,1175.24,0.2,3760.77,3.0,38.0,76.0,Wallet,unknown,940.192,February
+ORD-0335,2025-08-10,Burger Hub,Hyderabad,Mexican,Takeaway,7.0,246.49,0.15,1466.62,5.0,8.0,48.0,Upi,Refunded,258.8145,August
+ORD-0336,2025-08-29,Olive Bistro,Bhubaneswar,Italian,Dine-In,8.0,439.11,0.05,3337.24,3.0,8.0,48.0,Wallet,Cancelled,175.644,August
+ORD-0337,2025-07-26,Olive Bistro,Hyderabad,Chinese,Takeaway,8.0,977.41,0.1,7037.35,1.0,59.0,48.0,Debit Card,Completed,781.928,July
+ORD-0338,2025-03-02,Cafe Aroma,Bengaluru,Chinese,Takeaway,7.0,120.13,0.15,714.77,1.0,57.0,48.0,Wallet,Refunded,126.13649999999998,March
+ORD-0339,2025-11-23,The Curry House,Hyderabad,Mexican,Takeaway,6.0,1004.35,0.0,6026.1,4.0,26.0,48.0,Credit Card,Cancelled,0.0,November
+ORD-0160,2025-02-28,Urban Tandoor,Hyderabad,Indian,Takeaway,6.0,1009.47,0.05,5753.98,5.0,38.0,48.0,Cash,Completed,302.841,February
+ORD-0341,2025-03-26,Cafe Aroma,Delhi,Fast Food,Dine-In,5.0,764.15,0.0,3820.75,1.0,64.0,48.0,Upi,Cancelled,0.0,March
+ORD-0342,2025-04-08,Momo Street,Pune,Chinese,Takeaway,1.0,660.48,0.2,894.26,3.0,12.0,48.0,Debit Card,Refunded,132.096,April
+ORD-0343,2025-09-16,Coastal Treat,Bhubaneswar,Indian,Delivery,1.0,699.61,0.1,629.65,5.0,35.0,75.0,Upi,Refunded,69.961,September
+ORD-0344,2025-03-30,Momo Street,Delhi,Chinese,Takeaway,6.0,644.6,0.1,3480.84,4.0,43.0,48.0,Credit Card,Cancelled,386.76000000000005,March
+ORD-0345,2025-06-25,The Curry House,Bhubaneswar,Italian,Dine-In,7.0,754.83,0.2,4227.05,6.0,24.0,48.0,Wallet,Completed,1056.7620000000002,June
+ORD-0346,2025-04-13,Green Bowl,unknown,Continental,Delivery,3.0,1179.1,0.2,2829.84,2.0,37.0,79.0,Credit Card,Completed,707.46,April
+ORD-0347,2025-06-30,Dragon Wok,Bhubaneswar,Fast Food,Delivery,5.0,1062.77,0.1,4782.47,10.0,38.0,23.0,Cash,Cancelled,531.3850000000001,June
+ORD-0348,2025-03-16,Spice Garden,Bengaluru,South Indian,Takeaway,3.0,1181.56,0.2,2835.74,3.0,14.0,48.0,unknown,Completed,708.936,March
+ORD-0349,2025-10-05,SPICE GARDEN,Pune,Mexican,Dine-In,4.0,911.5,0.15,3099.1,4.0,20.0,48.0,Cash,Cancelled,546.9,October
+ORD-0350,2025-07-18,royal biryani,Pune,Indian,Dine-In,5.0,307.46,0.1,1383.57,2.0,63.0,48.0,Wallet,Refunded,153.73000000000002,July
+ORD-0351,2025-11-05,Green Bowl,Hyderabad,North Indian,Takeaway,3.0,1181.47,0.0,3544.41,2.0,16.0,48.0,Debit Card,Completed,0.0,November
+ORD-0352,2025-08-08,The Curry House,Chennai,Italian,Dine-In,5.0,86.32,0.1,388.44,2.0,7.0,48.0,Credit Card,Refunded,43.16,August
+ORD-0353,2025-01-27,Taste of India,Chennai,Mexican,Delivery,6.0,161.63,0.2,775.82,3.0,38.0,38.0,Upi,Refunded,193.95600000000002,January
+ORD-0354,2025-04-02,Taste of India,Delhi,Fast Food,Delivery,7.0,660.48,0.0,1280.86,2.0,47.0,52.0,Credit Card,Completed,0.0,April
+ORD-0355,2025-05-31,Green Bowl,Bhubaneswar,Indian,Dine-In,6.0,579.15,0.2,2779.92,5.0,63.0,48.0,Cash,Completed,694.98,May
+ORD-0356,2025-07-15,Food Junction,Mumbai,Fast Food,Takeaway,5.0,107.67,0.15,457.6,3.0,37.0,48.0,Debit Card,Completed,80.7525,July
+ORD-0357,2025-06-01,Food Junction,Hyderabad,Continental,Delivery,2.0,1142.0,0.0,2284.0,5.0,39.0,10.0,Cash,Completed,0.0,June
+ORD-0358,2025-12-10,Burger Hub,Hyderabad,Fast Food,Dine-In,4.0,682.28,0.2,2183.3,4.0,46.0,48.0,Upi,Completed,545.824,December
+ORD-0359,2025-08-24,Momo Street,Pune,Indian,Dine-In,2.0,140.78,0.05,267.48,5.0,36.0,48.0,Credit Card,Cancelled,14.078000000000001,August
+ORD-0360,2025-07-18,Cafe Aroma,Kolkata,Fast Food,Takeaway,1.0,516.24,0.0,516.24,5.0,5.0,48.0,Wallet,Completed,0.0,July
+ORD-0361,2025-12-25,Olive Bistro,Mumbai,Continental,Delivery,2.0,404.62,0.2,647.39,3.0,43.0,21.0,Credit Card,Cancelled,161.848,December
+ORD-0362,2025-07-15,unknown,Bengaluru,Mexican,Dine-In,4.0,232.75,0.1,837.9,3.0,23.0,48.0,Credit Card,Completed,93.10000000000001,July
+ORD-0363,2025-01-06,Dragon Wok,Delhi,Chinese,Dine-In,1.0,721.44,0.1,649.3,5.0,40.0,48.0,Credit Card,Completed,72.144,January
+ORD-0364,2025-06-26,Green Bowl,Kolkata,Italian,Dine-In,3.0,327.28,0.05,932.75,2.0,12.0,48.0,Wallet,Completed,49.092,June
+ORD-0365,2025-10-09,Cafe Aroma,Mumbai,North Indian,Delivery,2.0,360.77,0.0,721.54,5.0,36.0,52.0,Credit Card,Completed,0.0,October
+ORD-0366,2025-12-10,Burger Hub,Hyderabad,Chinese,Takeaway,2.0,1088.13,0.05,2067.45,4.0,33.0,48.0,Wallet,Completed,108.81300000000002,December
+ORD-0367,2025-12-22,South Spice,Delhi,Continental,Takeaway,7.0,268.88,0.05,1788.05,2.0,55.0,48.0,Debit Card,Completed,94.108,December
+ORD-0368,2025-07-04,Coastal Treat,Pune,Mexican,Takeaway,8.0,481.79,0.05,3661.6,4.0,40.0,48.0,Upi,Refunded,192.716,July
+ORD-0369,2025-02-11,Olive Bistro,Chennai,Italian,Delivery,4.0,374.82,0.2,1199.42,1.0,51.0,19.0,Cash,Refunded,299.856,February
+ORD-0370,2025-11-20,Spice Garden,Kolkata,South Indian,Dine-In,5.0,688.69,0.15,2926.93,4.0,46.0,48.0,Credit Card,Cancelled,516.5175,November
+ORD-0371,2025-04-25,Food Junction,Chennai,Italian,Takeaway,2.0,524.4,0.15,891.48,1.0,47.0,48.0,Wallet,Completed,157.32,April
+ORD-0372,2025-09-21,Coastal Treat,Bhubaneswar,Italian,Dine-In,3.0,904.23,0.1,2441.42,3.0,7.0,48.0,Debit Card,Completed,271.269,September
+ORD-0373,2025-02-02,The Curry House,Pune,South Indian,Dine-In,4.0,660.03,0.05,2508.11,4.0,35.0,48.0,Cash,Completed,132.006,February
+ORD-0374,2025-11-29,Pizza Point,Mumbai,North Indian,Delivery,5.0,728.07,0.15,3094.3,2.0,29.0,58.0,Credit Card,Refunded,546.0525,November
+ORD-0375,2025-12-01,unknown,Mumbai,North Indian,Takeaway,4.0,658.34,0.05,2501.69,3.0,36.0,48.0,Wallet,Completed,131.668,December
+ORD-0376,2025-09-14,Food Junction,Delhi,Mexican,Dine-In,4.0,166.34,0.2,532.29,3.0,18.0,48.0,Upi,Completed,133.072,September
+ORD-0377,2025-07-05,South Spice,Mumbai,South Indian,Takeaway,6.0,886.69,0.1,4788.13,4.0,35.0,48.0,Wallet,Completed,532.014,July
+ORD-0378,2025-11-28,unknown,Kolkata,Indian,Dine-In,1.0,223.23,0.15,189.75,2.0,13.0,48.0,Wallet,Completed,33.4845,November
+ORD-0379,2025-01-29,Coastal Treat,Chennai,Italian,Delivery,7.0,660.48,0.15,4470.12,1.0,61.0,46.0,Cash,Completed,693.504,January
+ORD-0380,2025-08-18,South Spice,Bhubaneswar,Mexican,Dine-In,4.0,1010.01,0.15,3434.03,2.0,55.0,48.0,Wallet,Refunded,606.006,August
+ORD-0381,2025-05-16,Coastal Treat,Pune,Mexican,Delivery,5.0,337.39,0.1,607.3,2.0,11.0,12.0,unknown,Refunded,168.695,May
+ORD-0382,2025-09-16,Burger Hub,Kolkata,Italian,Delivery,2.0,278.71,0.15,473.81,5.0,7.0,78.0,Wallet,Completed,83.61299999999999,September
+ORD-0383,2025-02-17,Cafe Aroma,Delhi,Indian,Delivery,7.0,664.69,0.05,4420.19,1.0,49.0,77.0,Debit Card,Completed,232.6415,February
+ORD-0384,2025-09-04,Taste of India,Kolkata,Continental,Delivery,2.0,556.55,0.05,1057.44,4.0,36.0,39.0,Cash,Completed,55.655,September
+ORD-0385,2025-11-03,Food Junction,Kolkata,North Indian,Dine-In,1.0,874.25,0.0,874.25,5.0,38.0,48.0,Wallet,Completed,0.0,November
+ORD-0386,2025-07-12,Burger Hub,Hyderabad,Continental,Takeaway,6.0,199.37,0.1,1076.6,5.0,21.0,48.0,Wallet,Cancelled,119.62200000000001,July
+ORD-0387,2025-10-17,Pizza Point,Chennai,Fast Food,Dine-In,7.0,698.36,0.15,4155.24,4.0,16.0,48.0,Wallet,Refunded,733.278,October
+ORD-0388,2025-09-05,The Curry House,Chennai,Continental,Delivery,7.0,904.08,0.2,5062.85,1.0,52.0,39.0,Debit Card,Completed,1265.7120000000002,September
+ORD-0389,2025-02-21,Green Bowl,Kolkata,Continental,Delivery,1.0,260.03,0.2,208.02,1.0,56.0,21.0,Upi,Cancelled,52.006,February
+ORD-0390,2025-11-04,Royal Biryani,Mumbai,Chinese,Takeaway,4.0,495.34,0.15,1684.16,1.0,51.0,48.0,unknown,Refunded,297.20399999999995,November
+ORD-0391,2025-12-02,Dragon Wok,Chennai,Indian,Dine-In,8.0,571.65,0.0,4573.2,5.0,23.0,48.0,Cash,Refunded,0.0,December
+ORD-0392,2025-09-19,Dragon Wok,Hyderabad,Italian,Delivery,1.0,482.91,0.2,386.33,1.0,15.0,21.0,unknown,Cancelled,96.58200000000001,September
+ORD-0393,2025-06-30,Burger Hub,Kolkata,Fast Food,Delivery,4.0,659.87,0.2,2111.58,1.0,63.0,21.0,Wallet,Completed,527.8960000000001,June
+ORD-0394,2025-10-14,food junction,Pune,Continental,Takeaway,4.0,759.13,0.0,3036.52,4.0,64.0,48.0,Wallet,Completed,0.0,October
+ORD-0395,2025-05-14,unknown,unknown,Chinese,Delivery,2.0,643.55,0.05,1222.74,1.0,56.0,75.0,Credit Card,Refunded,64.355,May
+ORD-0396,2025-10-22,The Curry House,Bhubaneswar,Fast Food,Delivery,8.0,942.36,0.05,7161.94,4.0,48.0,68.0,Wallet,Completed,376.944,October
+ORD-0397,2025-09-04,Urban Tandoor,Chennai,Chinese,Takeaway,4.0,838.14,0.0,3352.56,3.0,31.0,48.0,Wallet,Refunded,0.0,September
+ORD-0398,2025-01-05,Momo Street,Chennai,South Indian,Takeaway,2.0,526.8,0.2,842.88,3.0,9.0,48.0,Debit Card,Completed,210.72,January
+ORD-0399,2025-07-01,Green Bowl,Chennai,Italian,Delivery,4.0,638.88,0.0,2555.52,2.0,52.0,40.0,Credit Card,Completed,0.0,July
+ORD-0400,2025-04-28,Green Bowl,Hyderabad,Continental,Dine-In,2.0,214.26,0.0,428.52,4.0,44.0,48.0,Wallet,Completed,0.0,April
+ORD-0401,2025-09-04,Pizza Point,Pune,Mexican,Delivery,5.0,629.7,0.15,2676.22,3.0,30.0,38.0,Wallet,Completed,472.275,September
+ORD-0402,2025-01-28,Dragon Wok,Kolkata,Mexican,Delivery,1.0,642.77,0.1,578.49,2.0,34.0,25.0,Wallet,Cancelled,64.277,January
+ORD-0403,2025-06-11,Momo Street,Bengaluru,Indian,Delivery,4.0,504.96,0.0,2019.84,3.0,28.0,88.0,Credit Card,Completed,0.0,June
+ORD-0404,2025-10-08,The Curry House,Hyderabad,North Indian,Takeaway,6.0,489.84,0.1,2645.14,4.0,18.0,48.0,Credit Card,Completed,293.904,October
+ORD-0405,2025-07-25,The Curry House,Bhubaneswar,Italian,Delivery,3.0,1176.79,0.2,2824.3,2.0,57.0,22.0,Credit Card,Completed,706.0740000000001,July
+ORD-0406,2025-10-12,Royal Biryani,Kolkata,South Indian,Dine-In,3.0,609.75,0.0,1829.25,2.0,31.0,48.0,Upi,Refunded,0.0,October
+ORD-0407,2025-10-01,Momo Street,Pune,Mexican,Takeaway,5.0,709.6,0.15,3015.8,1.0,30.0,48.0,Upi,Completed,532.1999999999999,October
+ORD-0408,2025-04-21,Olive Bistro,Chennai,Mexican,Delivery,2.0,583.84,0.05,1109.3,3.0,28.0,56.0,Wallet,Refunded,58.38400000000001,April
+ORD-0409,2025-05-12,Pizza Point,Bengaluru,Fast Food,Dine-In,6.0,660.48,0.15,5362.4,2.0,41.0,48.0,Credit Card,Completed,594.432,May
+ORD-0410,2025-06-16,Burger Hub,Bhubaneswar,Mexican,Dine-In,7.0,767.3,0.1,4833.99,2.0,60.0,48.0,Credit Card,Cancelled,537.11,June
+ORD-0411,2025-11-20,South Spice,Kolkata,Chinese,Dine-In,3.0,660.48,0.05,1324.85,3.0,46.0,48.0,Credit Card,Refunded,99.072,November
+ORD-0412,2025-11-27,Royal Biryani,Chennai,Mexican,Takeaway,8.0,543.67,0.0,4349.36,1.0,13.0,48.0,Credit Card,Completed,0.0,November
+ORD-0413,2025-04-18,Coastal Treat,Kolkata,Chinese,Dine-In,2.0,1129.21,0.1,2032.58,5.0,8.0,48.0,Debit Card,Refunded,225.842,April
+ORD-0414,2025-02-12,Urban Tandoor,Chennai,Italian,Dine-In,7.0,426.5,0.0,2985.5,3.0,33.0,48.0,Upi,Refunded,0.0,February
+ORD-0415,2025-03-29,Spice Garden,Bengaluru,Continental,Takeaway,8.0,603.26,0.15,4102.17,3.0,40.0,48.0,Upi,Refunded,723.9119999999999,March
+ORD-0416,2025-04-01,South Spice,Bhubaneswar,Fast Food,Delivery,5.0,1097.99,0.1,4940.95,5.0,19.0,21.0,Debit Card,Completed,548.995,April
+ORD-0417,2025-07-07,Royal Biryani,Chennai,Italian,Takeaway,5.0,80.1,0.0,80.1,3.0,23.0,48.0,Wallet,Completed,0.0,July
+ORD-0418,2025-12-19,Food Junction,Bhubaneswar,Mexican,Takeaway,1.0,937.77,0.05,890.88,5.0,19.0,48.0,Wallet,Completed,46.8885,December
+ORD-0419,2025-04-07,Royal Biryani,Kolkata,Fast Food,Dine-In,3.0,880.73,0.2,2113.75,4.0,58.0,48.0,Upi,Completed,528.438,April
+ORD-0420,2025-02-10,Royal Biryani,Hyderabad,North Indian,Takeaway,5.0,542.45,0.0,2712.25,2.0,13.0,48.0,Cash,Cancelled,0.0,February
+ORD-0421,2025-11-13,Cafe Aroma,Chennai,Mexican,Dine-In,6.0,101.72,0.0,610.32,5.0,6.0,48.0,Cash,Completed,0.0,November
+ORD-0422,2025-05-18,Coastal Treat,Bhubaneswar,unknown,Dine-In,5.0,248.77,0.1,447.79,2.0,26.0,48.0,Credit Card,Cancelled,124.38500000000002,May
+ORD-0423,2025-07-10,Cafe Aroma,Bengaluru,Continental,Dine-In,3.0,142.76,0.1,385.45,1.0,39.0,48.0,Upi,Completed,42.828,July
+ORD-0424,2025-05-09,Olive Bistro,Kolkata,Indian,Dine-In,4.0,510.97,0.1,1839.49,2.0,52.0,48.0,Upi,Cancelled,204.38800000000003,May
+ORD-0425,2025-02-18,Dragon Wok,Hyderabad,Mexican,Takeaway,5.0,1128.56,0.0,5642.8,1.0,52.0,48.0,Credit Card,Cancelled,0.0,February
+ORD-0426,2025-11-23,The Curry House,Hyderabad,Continental,Dine-In,4.0,1170.07,0.0,4680.28,4.0,25.0,48.0,Upi,Completed,0.0,November
+ORD-0427,2025-10-27,Urban Tandoor,Kolkata,South Indian,Dine-In,1.0,730.81,0.2,584.65,3.0,49.0,48.0,unknown,Completed,146.162,October
+ORD-0428,2025-05-08,Coastal Treat,Bhubaneswar,Chinese,Delivery,6.0,1122.55,0.2,5388.24,1.0,8.0,55.0,Upi,Refunded,1347.06,May
+ORD-0429,2025-02-24,Coastal Treat,Bhubaneswar,South Indian,Takeaway,6.0,982.19,0.1,5303.83,3.0,6.0,48.0,unknown,Completed,589.3140000000001,February
+ORD-0430,2025-05-09,Food Junction,Bengaluru,Mexican,Delivery,8.0,706.11,0.15,4801.55,4.0,17.0,82.0,Upi,Refunded,847.332,May
+ORD-0431,2025-06-28,Pizza Point,unknown,North Indian,Delivery,3.0,157.14,0.0,471.42,4.0,36.0,43.0,Wallet,Completed,0.0,June
+ORD-0432,2025-08-21,Spice Garden,Kolkata,Italian,Dine-In,6.0,949.14,0.0,5694.84,3.0,51.0,48.0,Wallet,Cancelled,0.0,August
+ORD-0433,2025-04-08,Dragon Wok,Bhubaneswar,Italian,Delivery,5.0,441.31,0.2,1765.24,3.0,12.0,22.0,Wallet,Completed,441.31000000000006,April
+ORD-0434,2025-01-23,Olive Bistro,Delhi,Italian,Dine-In,4.0,199.9,0.0,799.6,1.0,7.0,48.0,Debit Card,Refunded,0.0,January
+ORD-0435,2025-11-16,Momo Street,Chennai,Indian,Takeaway,4.0,758.67,0.0,3034.68,1.0,64.0,48.0,Debit Card,Completed,0.0,November
+ORD-0436,2025-08-28,Taste of India,Bengaluru,unknown,Delivery,7.0,1000.67,0.2,5603.75,1.0,57.0,88.0,Credit Card,Refunded,1400.938,August
+ORD-0314,2025-01-21,Momo Street,Mumbai,North Indian,Dine-In,4.0,1155.86,0.0,4623.44,1.0,36.0,48.0,Wallet,Cancelled,0.0,January
+ORD-0438,2025-04-08,Green Bowl,Hyderabad,Italian,Delivery,7.0,915.64,0.2,5127.58,5.0,27.0,68.0,Debit Card,Completed,1281.896,April
+ORD-0439,2025-03-27,Taste of India,Delhi,Fast Food,Delivery,6.0,816.44,0.15,4163.84,5.0,36.0,55.0,Credit Card,Refunded,734.796,March
+ORD-0440,2025-06-16,Olive Bistro,Pune,Fast Food,Delivery,7.0,1005.29,0.05,6685.18,5.0,20.0,82.0,Wallet,Completed,351.8515,June
+ORD-0441,2025-12-07,Taste of India,Chennai,Continental,Takeaway,8.0,1155.0,0.0,9240.0,1.0,23.0,48.0,Wallet,Completed,0.0,December
+ORD-0442,2025-06-04,Spice Garden,Chennai,South Indian,Dine-In,6.0,104.31,0.2,500.69,3.0,63.0,48.0,Cash,Completed,125.17200000000001,June
+ORD-0443,2025-08-24,Pizza Point,Delhi,Italian,Takeaway,5.0,1076.38,0.0,6458.28,2.0,21.0,48.0,Cash,Refunded,0.0,August
+ORD-0444,2025-07-24,South Spice,Hyderabad,Chinese,Delivery,6.0,968.05,0.0,5808.3,4.0,57.0,83.0,Cash,Refunded,0.0,July
+ORD-0445,2025-11-25,The Curry House,Bengaluru,Fast Food,Dine-In,1.0,1112.5,0.05,1056.88,3.0,61.0,48.0,Debit Card,Completed,55.625,November
+ORD-0446,2025-04-27,Momo Street,Bengaluru,Fast Food,Dine-In,5.0,667.31,0.05,3169.72,5.0,41.0,48.0,Credit Card,Refunded,166.8275,April
+ORD-0447,2025-12-24,Green Bowl,Delhi,Indian,Delivery,7.0,1167.57,0.15,6947.04,5.0,37.0,21.0,Upi,Cancelled,1225.9485,December
+ORD-0448,2025-05-29,Taste of India,Kolkata,Italian,Dine-In,6.0,172.45,0.15,879.49,1.0,40.0,48.0,Credit Card,Completed,155.20499999999996,May
+ORD-0449,2025-07-24,Dragon Wok,Kolkata,Italian,Dine-In,8.0,706.41,0.1,5086.15,4.0,46.0,48.0,Wallet,Refunded,565.128,July
+ORD-0450,2025-09-26,Green Bowl,unknown,Chinese,Takeaway,7.0,442.22,0.15,2631.21,3.0,12.0,48.0,Debit Card,Completed,464.33099999999996,September
+ORD-0451,2025-06-28,unknown,Pune,Continental,Delivery,1.0,942.04,0.0,942.04,3.0,44.0,66.0,Wallet,Completed,0.0,June
+ORD-0452,2025-08-14,Spice Garden,Hyderabad,South Indian,Delivery,6.0,254.71,0.2,1222.61,1.0,12.0,16.0,Upi,unknown,305.652,August
+ORD-0453,2025-03-17,Olive Bistro,Chennai,Indian,Takeaway,2.0,421.73,0.1,759.11,1.0,26.0,48.0,Wallet,Completed,84.346,March
+ORD-0454,2025-04-15,Dragon Wok,Chennai,Mexican,Delivery,3.0,858.48,0.2,2060.35,1.0,29.0,84.0,Wallet,Completed,515.0880000000001,April
+ORD-0455,2025-05-11,Coastal Treat,Bengaluru,North Indian,Dine-In,5.0,139.46,0.2,557.84,1.0,9.0,48.0,Credit Card,Completed,139.46,May
+ORD-0456,2025-02-25,Spice Garden,Chennai,unknown,Dine-In,7.0,649.57,0.2,3637.59,1.0,62.0,48.0,Debit Card,Refunded,909.3980000000001,February
+ORD-0457,2025-09-30,Urban Tandoor,Delhi,South Indian,Delivery,8.0,707.97,0.2,4531.01,1.0,7.0,41.0,unknown,Completed,1132.7520000000002,September
+ORD-0458,2025-06-20,Cafe Aroma,Kolkata,Italian,Dine-In,6.0,846.43,0.05,4824.65,3.0,20.0,48.0,Cash,Completed,253.929,June
+ORD-0459,2025-07-18,Food Junction,Bengaluru,North Indian,Dine-In,3.0,462.8,0.1,1249.56,2.0,10.0,48.0,Wallet,Refunded,138.84,July
+ORD-0460,2025-11-17,Burger Hub,Hyderabad,unknown,Dine-In,3.0,557.64,0.05,1589.27,5.0,26.0,48.0,Wallet,Completed,83.64600000000002,November
+ORD-0461,2025-04-16,Burger Hub,Delhi,South Indian,Dine-In,5.0,851.16,0.15,3617.43,2.0,32.0,48.0,Wallet,Completed,638.37,April
+ORD-0462,2025-06-12,Urban Tandoor,Mumbai,Italian,Takeaway,3.0,894.33,0.05,2548.84,4.0,31.0,48.0,Debit Card,Completed,134.14950000000002,June
+ORD-0463,2025-03-19,Taste of India,Hyderabad,Chinese,Dine-In,3.0,109.34,0.15,278.82,5.0,22.0,48.0,Wallet,Completed,49.202999999999996,March
+ORD-0464,2025-04-29,Burger Hub,Bengaluru,Continental,Dine-In,8.0,230.18,0.15,1565.22,4.0,50.0,48.0,Upi,Cancelled,276.216,April
+ORD-0465,2025-09-09,Cafe Aroma,Delhi,Italian,Dine-In,4.0,116.1,0.0,464.4,3.0,65.0,48.0,Upi,Completed,0.0,September
+ORD-0466,2025-04-15,Urban Tandoor,Delhi,Mexican,Delivery,8.0,850.41,0.1,6122.95,2.0,32.0,61.0,Cash,Refunded,680.328,April
+ORD-0467,2025-07-14,Momo Street,Pune,Fast Food,Delivery,1.0,663.13,0.1,596.82,4.0,57.0,15.0,Upi,Refunded,66.313,July
+ORD-0468,2025-10-03,Royal Biryani,Bengaluru,Fast Food,Delivery,1.0,292.63,0.1,263.37,4.0,61.0,48.0,Credit Card,Cancelled,29.263,October
+ORD-0469,2025-03-27,Royal Biryani,Chennai,Indian,Delivery,3.0,599.21,0.2,1438.1,4.0,10.0,74.0,Cash,Completed,359.52600000000007,March
+ORD-0470,2025-10-27,Food Junction,Delhi,unknown,Takeaway,6.0,660.48,0.0,3509.94,4.0,42.0,48.0,Debit Card,Completed,0.0,October
+ORD-0471,2025-05-09,Pizza Point,Delhi,Chinese,Dine-In,2.0,870.97,0.2,1393.55,3.0,10.0,48.0,Wallet,Refunded,348.38800000000003,May
+ORD-0472,2025-03-23,Royal Biryani,Kolkata,unknown,Dine-In,6.0,713.35,0.2,3424.08,2.0,15.0,48.0,Upi,Completed,856.0200000000001,March
+ORD-0473,2025-08-03,The Curry House,unknown,Mexican,Takeaway,3.0,211.66,0.0,634.98,2.0,5.0,48.0,Cash,Cancelled,0.0,August
+ORD-0474,2025-09-12,Olive Bistro,Bhubaneswar,Indian,Delivery,8.0,346.42,0.15,2355.66,4.0,34.0,62.0,unknown,Completed,415.704,September
+ORD-0475,2025-11-04,South Spice,Bengaluru,South Indian,Delivery,5.0,774.14,0.15,3290.09,2.0,8.0,33.0,Upi,Completed,580.6049999999999,November
+ORD-0476,2025-12-01,Pizza Point,Bengaluru,Italian,Dine-In,5.0,450.84,0.0,2254.2,1.0,11.0,48.0,Upi,Completed,0.0,December
+ORD-0477,2025-12-11,The Curry House,Delhi,Mexican,Delivery,6.0,1123.26,0.0,6739.56,3.0,25.0,57.0,Debit Card,Completed,0.0,December
+ORD-0478,2025-08-07,Olive Bistro,Mumbai,North Indian,Takeaway,3.0,216.67,0.05,617.51,3.0,38.0,48.0,Wallet,Completed,32.5005,August
+ORD-0479,2025-12-23,Green Bowl,Bengaluru,Chinese,Delivery,2.0,621.7,0.2,994.72,5.0,64.0,46.0,Debit Card,Refunded,248.68000000000004,December
+ORD-0480,2025-06-12,The Curry House,Pune,Italian,Delivery,8.0,662.07,0.2,4237.25,4.0,36.0,33.0,Wallet,Completed,1059.3120000000001,June
+ORD-0481,2025-12-29,The Curry House,Hyderabad,Indian,Dine-In,1.0,600.67,0.0,600.67,2.0,56.0,48.0,Debit Card,Completed,0.0,December
+ORD-0482,2025-06-20,Pizza Point,Hyderabad,Indian,Delivery,4.0,852.82,0.05,3240.72,1.0,24.0,48.0,Wallet,Refunded,170.56400000000002,June
+ORD-0483,2025-06-15,Taste of India,Bengaluru,Chinese,Delivery,6.0,462.32,0.2,2219.14,5.0,44.0,13.0,Upi,Completed,554.784,June
+ORD-0484,2025-06-19,Olive Bistro,Pune,Mexican,Takeaway,1.0,803.13,0.1,722.82,2.0,36.0,48.0,Wallet,Completed,80.313,June
+ORD-0485,2025-08-25,Taste of India,Kolkata,Indian,Delivery,5.0,712.74,0.2,2850.96,3.0,40.0,78.0,Cash,Completed,712.74,August
+ORD-0486,2025-10-23,Burger Hub,Pune,Continental,Dine-In,3.0,394.12,0.0,1182.36,3.0,29.0,48.0,Wallet,Refunded,0.0,October
+ORD-0487,2025-07-19,Coastal Treat,Mumbai,North Indian,Delivery,6.0,875.02,0.05,4987.61,4.0,10.0,73.0,Upi,Completed,262.50600000000003,July
+ORD-0488,2025-08-20,Olive Bistro,Chennai,South Indian,Delivery,5.0,276.01,0.05,1311.05,1.0,54.0,35.0,Cash,Cancelled,69.0025,August
+ORD-0489,2025-09-17,Spice Garden,Bhubaneswar,Italian,Dine-In,6.0,1114.47,0.2,5349.46,5.0,24.0,48.0,Upi,Completed,1337.364,September
+ORD-0490,2025-09-22,Burger Hub,Delhi,South Indian,Delivery,1.0,594.49,0.2,475.59,5.0,36.0,10.0,Credit Card,Completed,118.89800000000001,September
+ORD-0491,2025-12-18,Olive Bistro,Mumbai,Continental,Takeaway,1.0,195.48,0.2,156.38,3.0,6.0,48.0,Upi,Completed,39.096000000000004,December
+ORD-0492,2025-04-13,Green Bowl,Chennai,North Indian,Delivery,6.0,945.52,0.2,4538.5,1.0,22.0,29.0,Upi,Completed,1134.624,April
+ORD-0493,2025-02-28,Spice Garden,Mumbai,South Indian,Delivery,6.0,695.29,0.05,3963.15,2.0,65.0,46.0,Wallet,Completed,208.587,February
+ORD-0494,2025-03-29,Urban Tandoor,Chennai,Continental,Delivery,8.0,136.81,0.0,1094.48,4.0,62.0,16.0,Cash,Cancelled,0.0,March
+ORD-0495,2025-01-28,Urban Tandoor,unknown,Fast Food,Dine-In,8.0,660.48,0.05,5854.05,3.0,57.0,48.0,Wallet,Completed,264.192,January
+ORD-0496,2025-08-27,South Spice,Delhi,Chinese,Delivery,8.0,188.93,0.05,1435.87,4.0,35.0,39.0,Upi,Completed,75.572,August
+ORD-0497,2025-12-11,The Curry House,Pune,Fast Food,Dine-In,6.0,963.43,0.05,5491.55,4.0,36.0,48.0,Cash,Cancelled,289.029,December
+ORD-0499,2025-06-16,Dragon Wok,unknown,North Indian,Delivery,8.0,528.91,0.1,3808.15,3.0,44.0,41.0,Wallet,Completed,423.128,June
+ORD-0500,2025-09-04,Royal Biryani,Mumbai,Continental,Dine-In,7.0,958.43,0.1,6038.11,5.0,55.0,48.0,Wallet,Completed,670.901,September
